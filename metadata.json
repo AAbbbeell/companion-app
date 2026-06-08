@@ -1,0 +1,6 @@
+{
+  "name": "Campus Companion",
+  "description": "An elegant, high-performance offline-first helper for student success. Organizes personal daily classroom schedules, maps campus structures, and serves real-time administrative and social announcements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
